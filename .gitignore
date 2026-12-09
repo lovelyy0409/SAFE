@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local data: retain only dataset notes and top-level benchmark manifests.
+/Datasets/*
+!/Datasets/README.md
+!/Datasets/File_List/
+/Datasets/File_List/*
+!/Datasets/File_List/*.csv
+/Datasets/File_List/tmp*.csv
+
+# Experiment output and local manuscript preparation.
+/rebuttal/
+/cr_*/
+/eval/
+/vis_results/
+/benchmark_exp/eval/
+/benchmark_exp/benchmark_eval_results/
+/benchmark_exp/benchmark_tuning_results/
+*.log
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Generated release package and preserved upstream website (local only).
+/github_release/
+/docs/index.html
+/docs/static/
+run_scripts/

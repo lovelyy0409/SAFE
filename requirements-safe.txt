@@ -1,0 +1,12 @@
+# Dependencies for SAFE (FMTS) and the two evaluation runners.
+# Install a CUDA-enabled PyTorch build for your system before running SAFE.
+torch>=2.0
+torchinfo>=1.8
+einops>=0.6
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+statsmodels>=0.14
+tqdm>=4.65
