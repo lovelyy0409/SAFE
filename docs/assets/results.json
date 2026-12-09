@@ -1,0 +1,87 @@
+{
+  "metric": "VUS-PR",
+  "aggregation": "Paper-reported average across six backbones within each dataset group.",
+  "source": "SAFE manuscript, multivariate and univariate comparison tables, AVG rows.",
+  "results": [
+    {
+      "benchmark": "TSB-AD-M",
+      "datasets": [
+        {
+          "name": "SMD",
+          "vanilla": 0.1725,
+          "safe": 0.3607
+        },
+        {
+          "name": "MSL",
+          "vanilla": 0.1844,
+          "safe": 0.3022
+        },
+        {
+          "name": "PSM",
+          "vanilla": 0.1707,
+          "safe": 0.3445
+        },
+        {
+          "name": "SMAP",
+          "vanilla": 0.1128,
+          "safe": 0.2093
+        },
+        {
+          "name": "TAO",
+          "vanilla": 0.7809,
+          "safe": 0.8087
+        },
+        {
+          "name": "SWaT",
+          "vanilla": 0.2002,
+          "safe": 0.4979
+        },
+        {
+          "name": "Exathlon",
+          "vanilla": 0.5748,
+          "safe": 0.975
+        }
+      ]
+    },
+    {
+      "benchmark": "TSB-AD-U",
+      "datasets": [
+        {
+          "name": "CATSv2",
+          "vanilla": 0.1303,
+          "safe": 0.3029
+        },
+        {
+          "name": "OPPORTUNITY",
+          "vanilla": 0.1766,
+          "safe": 0.6479
+        },
+        {
+          "name": "LTDB",
+          "vanilla": 0.313,
+          "safe": 0.4292
+        },
+        {
+          "name": "MITDB",
+          "vanilla": 0.099,
+          "safe": 0.1737
+        },
+        {
+          "name": "MSL",
+          "vanilla": 0.259,
+          "safe": 0.4046
+        },
+        {
+          "name": "NAB",
+          "vanilla": 0.1979,
+          "safe": 0.3
+        },
+        {
+          "name": "SMAP",
+          "vanilla": 0.301,
+          "safe": 0.4766
+        }
+      ]
+    }
+  ]
+}
