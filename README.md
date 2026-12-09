@@ -65,7 +65,7 @@ The chart summarizes the **AVG rows of Tables 1 and 2**: each value averages the
 </p>
 
 <details>
-<summary><strong>Appendix · Overall benchmark comparisons (Tables 7–8)</strong></summary>
+<summary><strong>Appendix · Overall benchmark comparisons </strong></summary>
 
 The following original appendix tables compare SAFE variants with other detectors across five detection metrics and parameter counts. This overall comparison is a separate evaluation setting from the dataset-group plug-and-play study above.
 
