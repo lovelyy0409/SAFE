@@ -1,0 +1,58 @@
+[
+  {
+    "image": "table1-multivariate.png",
+    "source_document": "SAFE_CR_RESTORED.pdf",
+    "source_sha256": "63561baa255458865acb3af466c134b8ef77b8eaf6330ca356f53321f1e3e83f",
+    "page": 5,
+    "clip_pdf_points": [
+      48,
+      48,
+      564,
+      212
+    ],
+    "render_dpi": 288,
+    "table": "Table 1"
+  },
+  {
+    "image": "table2-univariate.png",
+    "source_document": "SAFE_CR_RESTORED.pdf",
+    "source_sha256": "63561baa255458865acb3af466c134b8ef77b8eaf6330ca356f53321f1e3e83f",
+    "page": 5,
+    "clip_pdf_points": [
+      48,
+      212,
+      564,
+      374
+    ],
+    "render_dpi": 288,
+    "table": "Table 2"
+  },
+  {
+    "image": "table7-overall-univariate.png",
+    "source_document": "SAFE_EXTENDED.pdf",
+    "source_sha256": "b1939cdec6924af5e1dd889283d755a5c39f8d00774a07524df8a865fc0e20e4",
+    "page": 13,
+    "clip_pdf_points": [
+      48,
+      58,
+      564,
+      352
+    ],
+    "render_dpi": 288,
+    "table": "Table 7"
+  },
+  {
+    "image": "table8-overall-multivariate.png",
+    "source_document": "SAFE_EXTENDED.pdf",
+    "source_sha256": "b1939cdec6924af5e1dd889283d755a5c39f8d00774a07524df8a865fc0e20e4",
+    "page": 13,
+    "clip_pdf_points": [
+      48,
+      372,
+      564,
+      695
+    ],
+    "render_dpi": 288,
+    "table": "Table 8"
+  }
+]

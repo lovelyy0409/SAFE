@@ -33,13 +33,6 @@
 
 SAFE (**S**pectral-**A**nchor guided **F**low matching **E**nhancement) augments reconstruction-based time series anomaly detectors. The original backbone reconstructs dominant spectral anchors; a lightweight, anchor-conditioned flow-matching branch models spectral dynamics. Together, they reveal deviations in regular structures and irregular temporal behavior.
 
-<table>
-  <tr>
-    <td width="33%" align="center"><br><strong>01 &nbsp; Spectral anchors</strong><br><sub>Learn dominant spectral structure<br>with the reconstruction backbone.</sub><br><br></td>
-    <td width="34%" align="center"><br><strong>02 &nbsp; Conditional flow</strong><br><sub>Generate spectral dynamics<br>under anchor guidance.</sub><br><br></td>
-    <td width="33%" align="center"><br><strong>03 &nbsp; Plug &amp; play</strong><br><sub>Combine reconstruction and generation<br>for complementary anomaly evidence.</sub><br><br></td>
-  </tr>
-</table>
 
 <p align="center">
   <img src="docs/assets/framework.png" alt="SAFE framework: spectral-anchor reconstruction, frequency enhancement, spectral fluctuation masking, and conditional flow matching" width="100%"><br>
@@ -48,12 +41,46 @@ SAFE (**S**pectral-**A**nchor guided **F**low matching **E**nhancement) augments
 
 ## Results
 
-**VUS-PR improves across the dataset groups shown in the paper.** The figure reports the paper's average over six backbones within each dataset group: OmniAnomaly, AnomalyTransformer, Donut, TimesNet, FITS, and TimeMixer. Higher is better.
+The following tables are reproduced directly from the paper. Detection metrics are higher-is-better; the original numbers, rankings, and relative improvements are preserved. Click any table to open the full-resolution image.
+
+### Overall benchmark comparison
+
+**TSB-AD-U · Univariate**
 
 <p align="center">
-  <img src="docs/assets/results.png" alt="Paper-reported VUS-PR: vanilla backbones and SAFE, averaged across six backbones for seven multivariate and seven univariate dataset groups" width="100%"><br>
-  <sub>Paper-reported results on TSB-AD-M and TSB-AD-U. <a href="docs/results.md">View the numbers and aggregation details ↗</a></sub>
+  <a href="docs/assets/table7-overall-univariate.png"><img src="docs/assets/table7-overall-univariate.png" alt="Original paper Table 7: overall univariate TSB-AD-U comparison, including VUS-PR, VUS-ROC, AUC-PR, AUC-ROC, Point-F1, and parameter counts" width="100%"></a>
 </p>
+
+**TSB-AD-M · Multivariate**
+
+<p align="center">
+  <a href="docs/assets/table8-overall-multivariate.png"><img src="docs/assets/table8-overall-multivariate.png" alt="Original paper Table 8: overall multivariate TSB-AD-M comparison against statistical, neural, Transformer, and diffusion methods" width="100%"></a>
+</p>
+
+### Plug-and-play enhancement
+
+SAFE is evaluated with six reconstruction backbones: OmniAnomaly, AnomalyTransformer, Donut, TimesNet, FITS, and TimeMixer. The original tables report **VUS-PR** and the relative improvement over each vanilla backbone.
+
+<p align="center">
+  <a href="docs/assets/table1-multivariate.png"><img src="docs/assets/table1-multivariate.png" alt="Original paper Table 1: vanilla versus SAFE across six backbones and seven multivariate dataset groups" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="docs/assets/table2-univariate.png"><img src="docs/assets/table2-univariate.png" alt="Original paper Table 2: vanilla versus SAFE across six backbones and seven univariate dataset groups" width="100%"></a>
+</p>
+
+<details>
+<summary><strong>View the aggregate chart and numerical values</strong></summary>
+
+This additional view averages the six backbones within each dataset group, using the AVG rows of Tables 1 and 2.
+
+<p align="center">
+  <img src="docs/assets/results.png" alt="VUS-PR averaged across the six backbones in the paper's plug-and-play study" width="100%">
+</p>
+
+[View the numbers and source details](docs/results.md).
+
+</details>
 
 ## Quick start
 

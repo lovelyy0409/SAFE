@@ -1,5 +1,18 @@
 # Paper results
 
+## Original manuscript tables
+
+The README shows direct, 288-DPI PDF crops with the original captions and table entries:
+
+- [Table 7 — Overall TSB-AD-U comparison](assets/table7-overall-univariate.png), extended manuscript, page 13.
+- [Table 8 — Overall TSB-AD-M comparison](assets/table8-overall-multivariate.png), extended manuscript, page 13.
+- [Table 1 — Multivariate plug-and-play study](assets/table1-multivariate.png), main manuscript, page 5.
+- [Table 2 — Univariate plug-and-play study](assets/table2-univariate.png), main manuscript, page 5.
+
+The overall benchmark comparisons and the dataset-group plug-and-play study are separate experiments in the paper. Their numbers should be read within their own evaluation setting. Crop locations and source document checksums are recorded in [paper-tables.json](assets/paper-tables.json).
+
+## Aggregate chart data
+
 These are the VUS-PR values in the **AVG rows** of the SAFE manuscript's multivariate and univariate comparison tables. Each value averages the six backbones within one dataset group: OmniAnomaly, AnomalyTransformer, Donut, TimesNet, FITS, and TimeMixer. Higher is better.
 
 These are paper-reported results. They are not a new evaluation of this repository, and they are not averages over every series in the full TSB-AD benchmark.
