@@ -1,8 +1,7 @@
 <div align="center">
 
-# SAFE
+# SAFE:Enhancing Time Series Anomaly Detection<br>with Spectral-Anchor Guided Flow Matching
 
-### Enhancing Time Series Anomaly Detection<br>with Spectral-Anchor Guided Flow Matching
 
 **Spectral anchors · Conditional generation · Complementary anomaly evidence**
 
