@@ -1,7 +1,7 @@
 {
   "metric": "VUS-PR",
   "aggregation": "Paper-reported average across six backbones within each dataset group.",
-  "source": "SAFE manuscript, multivariate and univariate comparison tables, AVG rows.",
+  "source": "Camera-ready manuscript, Tables 1 and 2, AVG rows; Table 2 includes the corrected SAFE+TimesNet results.",
   "results": [
     {
       "benchmark": "TSB-AD-M",
@@ -49,39 +49,64 @@
         {
           "name": "CATSv2",
           "vanilla": 0.1303,
-          "safe": 0.3029
+          "safe": 0.3083
         },
         {
           "name": "OPPORTUNITY",
           "vanilla": 0.1766,
-          "safe": 0.6479
+          "safe": 0.645
         },
         {
           "name": "LTDB",
           "vanilla": 0.313,
-          "safe": 0.4292
+          "safe": 0.4197
         },
         {
           "name": "MITDB",
           "vanilla": 0.099,
-          "safe": 0.1737
+          "safe": 0.1758
         },
         {
           "name": "MSL",
           "vanilla": 0.259,
-          "safe": 0.4046
+          "safe": 0.4077
         },
         {
           "name": "NAB",
           "vanilla": 0.1979,
-          "safe": 0.3
+          "safe": 0.3036
         },
         {
           "name": "SMAP",
           "vanilla": 0.301,
-          "safe": 0.4766
+          "safe": 0.4768
         }
       ]
     }
-  ]
+  ],
+  "correction": {
+    "date": "2026-12-10",
+    "scope": "Corrected Table 2 SAFE+TimesNet row and dependent AVG values; not new experiments.",
+    "manuscript_sha256": "d828afaac46b09c579473d38bcff69ae33268d45e21b452fdf926be0ba5c9fb9",
+    "display_precision": "VUS-PR: four decimals; relative improvement: one decimal.",
+    "average_improvement": "Computed from unrounded means across the six displayed model rows, before display rounding.",
+    "datasets": [
+      "CATSv2",
+      "OPPORTUNITY",
+      "LTDB",
+      "MITDB",
+      "MSL",
+      "NAB",
+      "SMAP"
+    ],
+    "safe_timesnet": [
+      0.3589,
+      0.6952,
+      0.3893,
+      0.1764,
+      0.3385,
+      0.2945,
+      0.4516
+    ]
+  }
 }

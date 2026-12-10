@@ -41,7 +41,7 @@ SAFE (**S**pectral-**A**nchor guided **F**low matching **E**nhancement) augments
 
 ## Results
 
-SAFE enhances six reconstruction backbones: **OmniAnomaly, AnomalyTransformer, Donut, TimesNet, FITS, and TimeMixer**. The two main plug-and-play tables report **VUS-PR** and relative improvements over each vanilla backbone. Original values and emphasis are preserved; click a table to view it at full resolution.
+SAFE enhances six reconstruction backbones: **OmniAnomaly, AnomalyTransformer, Donut, TimesNet, FITS, and TimeMixer**. The two main plug-and-play tables report **VUS-PR** and relative improvements over each vanilla backbone. The numerical summaries below follow the camera-ready manuscript, including the corrected SAFE+TimesNet results in Table 2. [Full corrected Table 2 and source details](docs/results.md#table-2--univariate-plug-and-play-results).
 
 ### Multivariate · TSB-AD-M
 
@@ -51,18 +51,30 @@ SAFE enhances six reconstruction backbones: **OmniAnomaly, AnomalyTransformer, D
 
 ### Univariate · TSB-AD-U
 
-<p align="center">
-  <a href="docs/assets/table2-univariate.png"><img src="docs/assets/table2-univariate.png" alt="Original main-paper Table 2: vanilla versus SAFE across six backbones and seven univariate dataset groups" width="100%"></a>
-</p>
+The corrected **AVG row of Table 2** averages the six backbones within each dataset group:
+
+| Dataset group | Vanilla | + SAFE | Relative improvement |
+| :--- | ---: | ---: | ---: |
+| CATSv2 | 0.1303 | **0.3083** | 136.7% |
+| OPPORTUNITY | 0.1766 | **0.6450** | 265.3% |
+| LTDB | 0.3130 | **0.4197** | 34.1% |
+| MITDB | 0.0990 | **0.1758** | 77.5% |
+| MSL | 0.2590 | **0.4077** | 57.4% |
+| NAB | 0.1979 | **0.3036** | 53.4% |
+| SMAP | 0.3010 | **0.4768** | 58.4% |
+
+[View the full Table 2, including every backbone and the corrected TimesNet row →](docs/results.md#table-2--univariate-plug-and-play-results)
 
 ### Average gains across backbones
 
-The chart summarizes the **AVG rows of Tables 1 and 2**: each value averages the six backbones within one dataset group. Higher VUS-PR is better.
+The macro-average VUS-PR equally averages the seven dataset groups and six backbones in each main table:
 
-<p align="center">
-  <a href="docs/assets/results.png"><img src="docs/assets/results.png" alt="Plug-and-play VUS-PR gains: averages across six backbones in each multivariate and univariate dataset group" width="100%"></a><br>
-  <sub><a href="docs/results.md">View numerical values and source details ↗</a></sub>
-</p>
+| Benchmark | Vanilla | + SAFE |
+| :--- | ---: | ---: |
+| TSB-AD-M | 0.3138 | **0.4998** |
+| TSB-AD-U | 0.2110 | **0.3910** |
+
+[View all dataset-group averages and structured data →](docs/results.md)
 
 <details>
 <summary><strong>Appendix · Overall benchmark comparisons </strong></summary>
