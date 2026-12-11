@@ -41,59 +41,28 @@ SAFE (**S**pectral-**A**nchor guided **F**low matching **E**nhancement) augments
 
 ## Results
 
-SAFE enhances six reconstruction backbones: **OmniAnomaly, AnomalyTransformer, Donut, TimesNet, FITS, and TimeMixer**. The two main plug-and-play tables report **VUS-PR** and relative improvements over each vanilla backbone. The numerical summaries below follow the camera-ready manuscript, including the corrected SAFE+TimesNet results in Table 2. [Full corrected Table 2 and source details](docs/results.md#table-2--univariate-plug-and-play-results).
+Plug-and-play **VUS-PR** results for six reconstruction backbones on TSB-AD-M and TSB-AD-U.
 
 ### Multivariate · TSB-AD-M
 
 <p align="center">
-  <a href="docs/assets/table1-multivariate.png"><img src="docs/assets/table1-multivariate.png" alt="Original main-paper Table 1: vanilla versus SAFE across six backbones and seven multivariate dataset groups" width="100%"></a>
+  <img src="docs/assets/table1-multivariate.png" alt="Paper Table 1: multivariate plug-and-play results" width="100%">
 </p>
 
 ### Univariate · TSB-AD-U
 
-The corrected **AVG row of Table 2** averages the six backbones within each dataset group:
-
-| Dataset group | Vanilla | + SAFE | Relative improvement |
-| :--- | ---: | ---: | ---: |
-| CATSv2 | 0.1303 | **0.3083** | 136.7% |
-| OPPORTUNITY | 0.1766 | **0.6450** | 265.3% |
-| LTDB | 0.3130 | **0.4197** | 34.1% |
-| MITDB | 0.0990 | **0.1758** | 77.5% |
-| MSL | 0.2590 | **0.4077** | 57.4% |
-| NAB | 0.1979 | **0.3036** | 53.4% |
-| SMAP | 0.3010 | **0.4768** | 58.4% |
-
-[View the full Table 2, including every backbone and the corrected TimesNet row →](docs/results.md#table-2--univariate-plug-and-play-results)
+<p align="center">
+  <img src="docs/assets/table2-univariate.png" alt="Corrected paper Table 2: univariate plug-and-play results" width="100%">
+</p>
 
 ### Average gains across backbones
 
-The macro-average VUS-PR equally averages the seven dataset groups and six backbones in each main table:
+Macro-average VUS-PR across the seven dataset groups and six backbones in each main table.
 
 | Benchmark | Vanilla | + SAFE |
 | :--- | ---: | ---: |
 | TSB-AD-M | 0.3138 | **0.4998** |
 | TSB-AD-U | 0.2110 | **0.3910** |
-
-[View all dataset-group averages and structured data →](docs/results.md)
-
-<details>
-<summary><strong>Appendix · Overall benchmark comparisons </strong></summary>
-
-The following original appendix tables compare SAFE variants with other detectors across five detection metrics and parameter counts. This overall comparison is a separate evaluation setting from the dataset-group plug-and-play study above.
-
-**TSB-AD-U · Univariate**
-
-<p align="center">
-  <a href="docs/assets/table7-overall-univariate.png"><img src="docs/assets/table7-overall-univariate.png" alt="Original appendix Table 7: overall univariate TSB-AD-U comparison, including five detection metrics and parameter counts" width="100%"></a>
-</p>
-
-**TSB-AD-M · Multivariate**
-
-<p align="center">
-  <a href="docs/assets/table8-overall-multivariate.png"><img src="docs/assets/table8-overall-multivariate.png" alt="Original appendix Table 8: overall multivariate TSB-AD-M comparison" width="100%"></a>
-</p>
-
-</details>
 
 ## Quick start
 

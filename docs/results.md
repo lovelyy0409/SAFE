@@ -65,4 +65,4 @@ Each value equally averages the seven dataset groups and six backbones in the co
 - [Unchanged Table 7 — Overall TSB-AD-U comparison](assets/table7-overall-univariate.png).
 - [Unchanged Table 8 — Overall TSB-AD-M comparison](assets/table8-overall-multivariate.png).
 
-The original PDF crop metadata remains in [paper-tables.json](assets/paper-tables.json). The retained `table2-univariate.png` crop and `results.png` chart predate the correction; they are historical assets and are not used to display current results in the README.
+The original PDF crop metadata remains in [paper-tables.json](assets/paper-tables.json). The `table2-univariate.png` screenshot has been refreshed from the corrected camera-ready PDF. The retained `results.png` chart predates the correction and is not displayed in the README.

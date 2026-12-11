@@ -1,8 +1,8 @@
 [
   {
     "image": "table1-multivariate.png",
-    "source_document": "SAFE_CR_RESTORED.pdf",
-    "source_sha256": "63561baa255458865acb3af466c134b8ef77b8eaf6330ca356f53321f1e3e83f",
+    "source_document": "SAFE_arXiv_preview.pdf",
+    "source_sha256": "e8cbbb350ef970f215b0703fdd18cb30b9ef7231e2279a57ebc8c26390509da5",
     "page": 5,
     "clip_pdf_points": [
       48,
@@ -15,8 +15,8 @@
   },
   {
     "image": "table2-univariate.png",
-    "source_document": "SAFE_CR_RESTORED.pdf",
-    "source_sha256": "63561baa255458865acb3af466c134b8ef77b8eaf6330ca356f53321f1e3e83f",
+    "source_document": "SAFE_arXiv_preview.pdf",
+    "source_sha256": "e8cbbb350ef970f215b0703fdd18cb30b9ef7231e2279a57ebc8c26390509da5",
     "page": 5,
     "clip_pdf_points": [
       48,
