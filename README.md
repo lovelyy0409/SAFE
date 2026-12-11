@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aaai.org/conference/aaai/aaai-27/"><img src="docs/assets/hero.svg" alt="SAFE — Accepted at AAAI 2027 — with the official AAAI-27 conference mark" width="100%"></a>
+  <img src="docs/assets/safe-icon.svg" alt="SAFE icon: a mint waveform with an orange anomaly marker" width="88" height="88">
 </p>
 
 <h1 align="center">SAFE: Enhancing Time Series Anomaly Detection<br>with Spectral-Anchor Guided Flow Matching</h1>
