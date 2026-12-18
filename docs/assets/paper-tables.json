@@ -54,5 +54,33 @@
     ],
     "render_dpi": 288,
     "table": "Table 8"
+  },
+  {
+    "image": "table1-AAAI_36225-multivariate.png",
+    "source_document": "AAAI_36225.pdf",
+    "source_sha256": "f13074ba3b8c3a102a45ab31d8d7ee446c36c7c6441fa1c9aef1ca25f254d0a1",
+    "page": 5,
+    "clip_pdf_points": [
+      48,
+      50,
+      564,
+      203
+    ],
+    "render_dpi": 288,
+    "table": "Table 1"
+  },
+  {
+    "image": "table2-AAAI_36225-univariate.png",
+    "source_document": "AAAI_36225.pdf",
+    "source_sha256": "f13074ba3b8c3a102a45ab31d8d7ee446c36c7c6441fa1c9aef1ca25f254d0a1",
+    "page": 5,
+    "clip_pdf_points": [
+      48,
+      209,
+      564,
+      362
+    ],
+    "render_dpi": 288,
+    "table": "Table 2"
   }
 ]

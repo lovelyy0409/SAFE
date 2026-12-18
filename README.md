@@ -46,13 +46,13 @@ Plug-and-play **VUS-PR** results for six reconstruction backbones on TSB-AD-M an
 ### Multivariate · TSB-AD-M
 
 <p align="center">
-  <img src="docs/assets/table1-multivariate.png" alt="Latest paper Table 1: multivariate plug-and-play results" width="100%">
+  <img src="docs/assets/table1-AAAI_36225-multivariate.png" alt="Latest paper Table 1: multivariate plug-and-play results" width="100%">
 </p>
 
 ### Univariate · TSB-AD-U
 
 <p align="center">
-  <img src="docs/assets/table2-univariate.png" alt="Latest paper Table 2: univariate plug-and-play results" width="100%">
+  <img src="docs/assets/table2-AAAI_36225-univariate.png" alt="Latest paper Table 2: univariate plug-and-play results" width="100%">
 </p>
 
 ### Average gains across backbones
