@@ -1,28 +1,28 @@
 [
   {
     "image": "table1-multivariate.png",
-    "source_document": "SAFE_arXiv_preview.pdf",
-    "source_sha256": "e8cbbb350ef970f215b0703fdd18cb30b9ef7231e2279a57ebc8c26390509da5",
+    "source_document": "AAAI_36225.pdf",
+    "source_sha256": "f13074ba3b8c3a102a45ab31d8d7ee446c36c7c6441fa1c9aef1ca25f254d0a1",
     "page": 5,
     "clip_pdf_points": [
       48,
-      48,
+      50,
       564,
-      212
+      203
     ],
     "render_dpi": 288,
     "table": "Table 1"
   },
   {
     "image": "table2-univariate.png",
-    "source_document": "SAFE_arXiv_preview.pdf",
-    "source_sha256": "e8cbbb350ef970f215b0703fdd18cb30b9ef7231e2279a57ebc8c26390509da5",
+    "source_document": "AAAI_36225.pdf",
+    "source_sha256": "f13074ba3b8c3a102a45ab31d8d7ee446c36c7c6441fa1c9aef1ca25f254d0a1",
     "page": 5,
     "clip_pdf_points": [
       48,
-      212,
+      209,
       564,
-      374
+      362
     ],
     "render_dpi": 288,
     "table": "Table 2"

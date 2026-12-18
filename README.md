@@ -46,13 +46,13 @@ Plug-and-play **VUS-PR** results for six reconstruction backbones on TSB-AD-M an
 ### Multivariate · TSB-AD-M
 
 <p align="center">
-  <img src="docs/assets/table1-multivariate.png" alt="Paper Table 1: multivariate plug-and-play results" width="100%">
+  <img src="docs/assets/table1-multivariate.png" alt="Latest paper Table 1: multivariate plug-and-play results" width="100%">
 </p>
 
 ### Univariate · TSB-AD-U
 
 <p align="center">
-  <img src="docs/assets/table2-univariate.png" alt="Corrected paper Table 2: univariate plug-and-play results" width="100%">
+  <img src="docs/assets/table2-univariate.png" alt="Latest paper Table 2: univariate plug-and-play results" width="100%">
 </p>
 
 ### Average gains across backbones
@@ -63,25 +63,6 @@ Macro-average VUS-PR across the seven dataset groups and six backbones in each m
 | :--- | ---: | ---: |
 | TSB-AD-M | 0.3138 | **0.4998** |
 | TSB-AD-U | 0.2110 | **0.3910** |
-
-<details>
-<summary><strong>Appendix · Overall benchmark comparisons</strong></summary>
-
-The appendix tables compare SAFE variants with other detectors across five detection metrics and parameter counts. This is a separate evaluation setting from the plug-and-play study above.
-
-**TSB-AD-U · Univariate**
-
-<p align="center">
-  <img src="docs/assets/table7-overall-univariate.png" alt="Paper appendix Table 7: overall univariate benchmark comparison" width="100%">
-</p>
-
-**TSB-AD-M · Multivariate**
-
-<p align="center">
-  <img src="docs/assets/table8-overall-multivariate.png" alt="Paper appendix Table 8: overall multivariate benchmark comparison" width="100%">
-</p>
-
-</details>
 
 ## Quick start
 

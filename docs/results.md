@@ -1,8 +1,8 @@
 # Paper results
 
-These VUS-PR results follow Tables 1 and 2 of the camera-ready SAFE manuscript. Table 2 includes the corrected SAFE+TimesNet row and its dependent AVG values. This is a reporting correction, not a new evaluation of the repository.
+These VUS-PR results have been verified against Tables 1 and 2 on page 5 of the latest supplied manuscript, `AAAI_36225.pdf`. Table 2 includes the corrected SAFE+TimesNet row and its dependent AVG values. This is a reporting correction, not a new evaluation of the repository.
 
-The main tables evaluate dataset-group plug-and-play performance. The overall detector comparisons in appendix Tables 7 and 8 are a separate evaluation setting and are unchanged by this correction.
+The main tables evaluate dataset-group plug-and-play performance. Appendix benchmark comparisons are currently omitted from the repository homepage.
 
 ## Table 2 — Univariate plug-and-play results
 
@@ -62,7 +62,5 @@ Each value equally averages the seven dataset groups and six backbones in the co
 - Values and relative improvements were transcribed from the camera-ready LaTeX and the AVG values were independently checked against its six displayed model rows. VUS-PR is displayed to four decimal places and improvements to one decimal place.
 - [Structured AVG data and correction provenance](assets/results.json).
 - [Unchanged Table 1 — Multivariate plug-and-play study](assets/table1-multivariate.png).
-- [Unchanged Table 7 — Overall TSB-AD-U comparison](assets/table7-overall-univariate.png).
-- [Unchanged Table 8 — Overall TSB-AD-M comparison](assets/table8-overall-multivariate.png).
 
-The original PDF crop metadata remains in [paper-tables.json](assets/paper-tables.json). The `table2-univariate.png` screenshot has been refreshed from the corrected camera-ready PDF. The retained `results.png` chart predates the correction and is not displayed in the README.
+The original PDF crop metadata remains in [paper-tables.json](assets/paper-tables.json). Both main-table screenshots have been refreshed directly from page 5 of `AAAI_36225.pdf`. The retained `results.png` chart predates the correction and is not displayed in the README.

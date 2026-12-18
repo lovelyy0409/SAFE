@@ -1,7 +1,7 @@
 {
   "metric": "VUS-PR",
   "aggregation": "Paper-reported average across six backbones within each dataset group.",
-  "source": "Camera-ready manuscript, Tables 1 and 2, AVG rows; Table 2 includes the corrected SAFE+TimesNet results.",
+  "source": "AAAI_36225.pdf, page 5, Tables 1 and 2; all 42 backbone/dataset comparisons and both AVG rows verified.",
   "results": [
     {
       "benchmark": "TSB-AD-M",
@@ -108,5 +108,10 @@
       0.2945,
       0.4516
     ]
+  },
+  "source_document": {
+    "name": "AAAI_36225.pdf",
+    "sha256": "f13074ba3b8c3a102a45ab31d8d7ee446c36c7c6441fa1c9aef1ca25f254d0a1",
+    "page": 5
   }
 }
